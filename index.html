@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>COD‑Style FPS | Full Edition</title>
+    <link rel="stylesheet" href="style.css">
+    <script type="importmap">
+        {
+            "imports": {
+                "three": "https://unpkg.com/three@0.128.0/build/three.module.js",
+                "three/addons/": "https://unpkg.com/three@0.128.0/examples/jsm/"
+            }
+        }
+    </script>
+</head>
+<body>
+    <div id="ui">
+        <div id="crosshair"></div>
+        <div id="health-bar-container"><div id="health-bar"></div></div>
+        <div id="score">SCORE: 0</div>
+        <div id="wave">WAVE: 1</div>
+        <div id="weapon-info">🔫 PISTOL | 1/2</div>
+        <div id="ammo">🔁 INFINITE AMMO</div>
+        <div id="challenge">⭐ DAY CHALLENGE: 0 / 500</div>
+        <div id="leaderboard-panel">
+            <h3>🏆 LEADERBOARD</h3>
+            <ul id="leaderboard-list"></ul>
+        </div>
+        <div id="login-panel">
+            <input type="text" id="username" placeholder="Enter name" maxlength="16">
+            <button id="login-btn">PLAY</button>
+        </div>
+        <div id="game-controls">
+            <button id="next-level-btn">▶ NEXT LEVEL +</button>
+            <button id="restart-btn">🔄 RESTART</button>
+        </div>
+        <div id="weapon-select">1 - PISTOL &nbsp;&nbsp; 2 - RIFLE</div>
+        <div id="game-over" class="hidden">
+            <h1>GAME OVER</h1>
+            <p>Score: <span id="final-score">0</span></p>
+            <button id="gameover-restart">RESTART</button>
+        </div>
+    </div>
+    <script type="module" src="game.js"></script>
+</body>
+</html>
